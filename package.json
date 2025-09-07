@@ -19,7 +19,7 @@
     "payment-gateway"
   ],
   "author": "Ebrima Mbye",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "dependencies": {
     "modem-pay": "^1.0.4"
   },
@@ -33,10 +33,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/modempay-sdk.git"
+    "url": "https://github.com/Ebrima-Mbye/modempay-sdk.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/modempay-sdk/issues"
+    "url": "https://github.com/Ebrima-Mbye/modempay-sdk.gitissues"
   },
-  "homepage": "https://github.com/yourusername/modempay-sdk#readme"
+  "homepage": "https://github.com/Ebrima-Mbye/modempay-sdk.git#readme"
 }
